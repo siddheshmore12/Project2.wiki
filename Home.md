@@ -24,3 +24,4 @@ Our web application, "FaceInsight," is designed to analyze Facebook user photos 
 # Interface Mockup 
 ## Login Screen:
 * Facebook Login: Users can log in via Facebook authentication to retrieve their photo albums. 
+![](https://github.com/siddheshmore12/Project2/blob/main/Login.png)
