@@ -1,6 +1,6 @@
 # Project 2 Proposal: Facebook Image Analysis Web App 
 
-## Group Name: 
+## Group Name: Group9
 
 ## Group Members:
 Siddhesh Kisan More(su4822)
