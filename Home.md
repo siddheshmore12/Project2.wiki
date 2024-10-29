@@ -21,6 +21,23 @@ Our web application, "FaceInsight," is designed to analyze Facebook user photos 
 
 * Allow users to create photo albums based on detected patterns (e.g., all photos with pets, all vacation photos, etc.). 
 
+# Enhanced AI-Generated Album Titles & Summaries
+Integrating NLP (Natural Language Processing) with a customizable album title and summary generator, FaceInsight aims to provide users with a unique and contextually enriched experience by using emotional, contextual, and personal data. Customization options allow users to define themes, specify moods, and choose stylistic preferences for album titles, giving users more control over how their memories are presented.
+
+Personalized Title Styles and Themes:
+
+Thematic Title Suggestions: Users can select from title themes like "Family Moments," "Travel Diaries," or "Life’s Little Moments."
+Custom Mood Themes: Users can choose mood-specific titles, such as "Peaceful Days" or "Exciting Escapes," to match the overall sentiment detected across photos.
+Seasonal & Location-Based Titles: AI will suggest titles based on season or location, such as "Autumn Adventures in the City" or "Winter Getaway Memories."
+Dynamic Summaries Based on Event Type:
+
+Event Identification: For photos with location tags and event indicators (e.g., holiday weekends, festivals), AI generates titles like "Fourth of July BBQ" or "Thanksgiving Family Time."
+Customizable Length: Users can choose between brief summaries (one line) or more detailed summaries that highlight key emotions, activities, and objects detected in the photos.
+Sentiment-Driven Customization:
+
+Mood Keywords: Users can select specific moods to emphasize in titles and summaries, such as "Joyful," "Reflective," or "Surprising."
+Emotion Highlights: AI will automatically detect and highlight dominant emotions in a group of photos, providing titles like "Happy Days with Friends" or "Serene Nature Escapes."
+
 # Interface Mockup 
 ## Login Screen:
 * Facebook Login: Users can log in via Facebook authentication to retrieve their photo albums. 
