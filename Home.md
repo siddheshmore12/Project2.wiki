@@ -57,7 +57,7 @@ Emotion Highlights: AI will automatically detect and highlight dominant emotions
 
        Users can download a PDF report of their photo insights. 
 
-![](https://github.com/siddheshmore12/Project2/blob/main/Dashboard.png)
+![](https://github.com/siddheshmore12/Project2/blob/main/DAsh.png)
 
 # How the Google Vision API and Database Are Used 
 * Google Vision API Integration: 
