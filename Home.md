@@ -33,7 +33,7 @@ Emotion Highlights: AI will automatically detect and highlight dominant emotions
 ## Login Screen:
 * Facebook Login: Users can log in via Facebook authentication to retrieve their photo albums. 
 
-https://github.com/siddheshmore12/Project2/blob/main/login.png
+![](https://github.com/siddheshmore12/Project2/blob/main/login.png)
 
 ## Main Dashboard:
 * Upload/Select Photos: After login, users can select specific photo albums for analysis. 
