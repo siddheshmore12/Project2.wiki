@@ -6,7 +6,7 @@ Vedashree Bhat (dl4176)
 
 # A.  Documentation - Intro Page :
 ### Application Name : FaceInsight 
-URL of Deployed Application: https://frontend-dot-pinsight.wm.r.appspot.com 
+URL of Deployed Application:
 Application Purpose : 
 FaceInsight is an innovative web application that processes user photos from Pinterest using 
 the Google Vision API. It provides detailed emotional insights, identifies patterns in uploaded 
