@@ -50,8 +50,7 @@ Pinterest account.
 ◦ Redirects users to the backend's Pinterest OAuth endpoint for authentication. 
 ◦ Enhances aesthetics by using a background image and responsive design. 
 
-### 3. LoginCallback.js - https://github.com/siddheshmore12/Project2/blob/main/pinsight/src/
- components/LoginCallback.js
+### 3. LoginCallback.js - https://github.com/siddheshmore12/Project2/blob/main/pinsight/src/components/LoginCallback.js
 Purpose: Handles the Pinterest OAuth callback after user authentication. 
 • Functionality: 
 ◦ Extracts the accessToken from the URL query parameters. 
@@ -60,9 +59,8 @@ Purpose: Handles the Pinterest OAuth callback after user authentication.
 case of errors during login. 
 ◦ Simplifies user flow by managing the OAuth token seamlessly in the background. 
 
-### 4. Dashboard.js - https://github.com/siddheshmore12/Project2/blob/main/pinsight/src/
- components/Dashboard.js
- • Purpose: Serves as the main page for displaying the user's Pinterest pins. 
+### 4. Dashboard.js - https://github.com/siddheshmore12/Project2/blob/main/pinsight/src/components/Dashboard.js
+• Purpose: Serves as the main page for displaying the user's Pinterest pins. 
 • Functionality: 
 ◦ Fetches pins from the backend using the accessToken for authentication. 
 ◦ Displays pins in a grid layout, including their title, description, link, and image. 
@@ -72,8 +70,7 @@ viewing albums.
 user experience. 
 ◦ Includes a button for navigating to the album view. 
 
-### 5.SentimentAnalysis.js - https://github.com/siddheshmore12/Project2/blob/main/pinsight/
- src/components/SentimentAnalysis.js
+### 5.SentimentAnalysis.js - https://github.com/siddheshmore12/Project2/blob/main/pinsight/src/components/SentimentAnalysis.js
  Purpose: Performs and displays sentiment analysis results for a specific Pinterest pin. 
 • Functionality: 
 ◦ Sends the pinId and accessToken to the backend to fetch sentiment data. 
@@ -83,8 +80,7 @@ components for emotions like joy, anger, sorrow, and surprise.
 library. 
 ◦ Handles loading states, errors, and missing data gracefully, ensuring usability.
 
-### 6. Album.js - https://github.com/siddheshmore12/Project2/blob/main/pinsight/src/components/
- Album.js
+### 6. Album.js - https://github.com/siddheshmore12/Project2/blob/main/pinsight/src/components/Album.js
  • Purpose: Provides an interface for users to view albums created from their Pinterest pins. 
 • Functionality: 
 ◦ Fetches album data from the backend, using accessToken for secure access. 
@@ -93,8 +89,7 @@ exploring album contents.
 ◦ Serves as an extension of the Dashboard, allowing better organization of pins.
 
 ## Backend :
-###  1. firebase-setup.js - https://github.com/siddheshmore12/Project2/blob/main/backend/firebase
-setup.js
+###  1. firebase-setup.js - https://github.com/siddheshmore12/Project2/blob/main/backend/firebase-setup.js
 This file handles the setup of Firebase in your application. It imports the Firebase Admin SDK 
 and initializes it with credentials from a service account JSON file. The Firebase Admin SDK 
 allows the application to interact with Firebase services, particularly Firestore (a NoSQL 
