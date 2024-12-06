@@ -9,7 +9,7 @@ Vedashree Bhat (dl4176)
 URL of Deployed Application:
 Application Purpose : 
 FaceInsight is an innovative web application that processes user photos from Pinterest using 
-the Google Vision API. It provides detailed emotional insights, identifies patterns in uploaded 
+the Google Vision API and provies user with movie recommendations based on the mood. It provides detailed emotional insights, identifies patterns in uploaded 
 images, and organizes them into well-structured albums. The application offers users a seamless 
 way to explore and relive their memories through meaningful emotional and contextual 
 summaries.
@@ -25,7 +25,7 @@ scenes in photos, grouping them contextually.
 capturing emotional trends across events or timeframes.
 
 FaceInsight focuses on providing a straightforward yet insightful way to organize and analyze 
-Pinterest photo collections, offering users an enriched experience of their photo memories. 
+Pinterest photo collections, offering users movie recommendations based on mood. 
 
 # B. Documentation - Description Page : 
 ## Frontend : 
@@ -119,25 +119,21 @@ user profiles and pins).
 
 # C. Documentation - Demonstration of Application working Page : 
 ### 1. Screenshots showing results for users : 
-User 1 with ID - 980447781380139397 -: 
-
-User 2 with ID - 758997343483836669 -: 
-
-Dashboard User 1 :-
-
-Dashboard User 2 :-
-
-Album User 1 :- 
-
+User 1   -: 
+![](https://github.com/siddheshmore12/Project2/blob/main/DashUser1.png)
+User 2  -: 
+![](https://github.com/siddheshmore12/Project2/blob/main/DashUser2.png)
+Album User 1 :-
+![](https://github.com/siddheshmore12/Project2/blob/main/AlbumUser2.png)
 Album User 2 :-
+![](https://github.com/siddheshmore12/Project2/blob/main/AlbumUser2.png)
 
-### 2. Screenshot after adding a new image to the pinterest account and the 
-resulting change in output when running the Application : 
-
-### 3. Screenshots of the data stored in "Google Database” : 
+### 2. Screenshots of the data stored in "Google Database” :
+![](https://github.com/siddheshmore12/Project2/blob/main/Database.png) 
 
 ### 4. Screenshots showing how the application uses the Google Vision API and 
 what calls are made and example of returned results :
+![](https://github.com/siddheshmore12/Project2/blob/main/GoogleVisionSS2.png)
 
 # D. Documentation - Google Database Page :
 Part 1: Setup of Firestore and Structure of Stored Data 
